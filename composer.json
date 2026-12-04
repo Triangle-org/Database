@@ -21,7 +21,10 @@
     "source": "https://github.com/Triangle-org/Database"
   },
   "scripts": {
-    "test": "php tests/bootstrap.php"
+    "test": [
+      "php tests/database-config-compatibility.php",
+      "php tests/bootstrap.php"
+    ]
   },
   "autoload": {
     "psr-4": {

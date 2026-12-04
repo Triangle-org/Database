@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Avoid PHP 8.5 deprecation errors when configuring the MySQL SSL CA PDO option.
+
+### Tests
+- Check the database configuration with deprecations promoted to exceptions and run this check in CI with `pdo_mysql` enabled.
+
 ---
 
 ## [2.0.0] - 2026-11-21

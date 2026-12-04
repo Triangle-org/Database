@@ -10,7 +10,7 @@ Composer-пакет `triangle/database`, PHP `^8.2`. Следуй существ
 composer test
 ```
 
-В `composer.json` эта команда запускает `php tests/bootstrap.php`. CI также проверяет Composer manifest, аудит зависимостей и синтаксис PHP; тестовый скрипт вызывается, если объявлен.
+В `composer.json` эта команда проверяет совместимость конфигурации MySQL и запускает SQLite integration test. CI также проверяет Composer manifest, аудит зависимостей и синтаксис PHP.
 
 ## Ограничения
 
