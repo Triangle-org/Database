@@ -2,7 +2,7 @@
 
 Triangle Database подключает [Illuminate Database](https://laravel.com/docs/database) к приложениям на Triangle Engine 9 и Localzet Server 7. Компонент запускает Eloquent и query builder, регистрирует соединения из конфигурации Engine и связывает пагинацию с текущим запросом.
 
-Текущая версия — [`2.1.0`](https://github.com/Triangle-org/Database/releases/tag/v2.1.0). Она поддерживает Triangle Engine 9, Localzet Server 7 и Illuminate Database 12 или 13. Опубликованная линия `1.x` рассчитана на старые версии Engine и несовместима с этим выпуском.
+Текущая версия — [`2.1.1`](https://github.com/Triangle-org/Database/releases/tag/v2.1.1). Она поддерживает Triangle Engine 9, Localzet Server 7 и Illuminate Database 12 или 13. Опубликованная линия `1.x` рассчитана на старые версии Engine и несовместима с этим выпуском.
 
 ## Совместимость
 
